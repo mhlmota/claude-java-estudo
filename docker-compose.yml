@@ -1,0 +1,14 @@
+services:
+  javac:
+    image: eclipse-temurin:21-jdk
+    volumes:
+      - .:/app
+    working_dir: /app
+    entrypoint: ["javac"]
+
+  java:
+    image: eclipse-temurin:21-jdk
+    volumes:
+      - .:/app
+    working_dir: /app
+    entrypoint: ["java"]
